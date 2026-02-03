@@ -23,10 +23,10 @@ npm install
 
 ### Create .env file:
 
-PORT=3000
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=
+PORT=3000  
+DB_HOST=localhost  
+DB_USER=root  
+DB_PASSWORD=  
 DB_NAME=crud_db
 
 ### Run server:
